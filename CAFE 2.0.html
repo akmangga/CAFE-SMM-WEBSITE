@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ms">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life in UMS</title>
+
+    <style>
+        body {
+            font-family: 'Poppins', 'Times-new-romen';
+            margin: 0;
+            background: linear-gradient(to bottom right, #fff8e1, #fff);
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 10px;
+            font-style: normal;
+            background: #ffb300;
+            color: white;
+            font-size: 2em;
+            font-weight: bold;
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+
+        }
+
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 350px;
+            overflow: hidden;
+        }
+
+        .hero img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 1.2s ease-in-out;
+        }
+
+        .hero img.active {
+            opacity: 1;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .filter-buttons button {
+            border: none;
+            background: #ffe082;
+            color: #333;
+            padding: 10px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .filter-buttons button.active,
+        .filter-buttons button:hover {
+            background: #ffb300;
+            color: white;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 10px 15px 5px;
+        }
+
+        .card p {
+            margin: 0 15px 15px;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>CAFE SMJ SMM ABC Sdn Bhd</header>
+    <div class="block">
+        <div class="filter-button">
+
+        </div>
+    </div>
+
+    <!-- Hero Slider -->
+    <section class="hero">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8UkVTVEFVUkFOVHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+            class="active" alt="">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8UkVTVEFVUkFOVHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=500"
+            alt="">
+        <img src="" alt="">
+        <img src="" alt="">
+    </section>
+
+    <!-- Content -->
+    <div class="container">
+        <div class="filter-buttons">
+            <button class="active" data-category="all">All</button>
+            <button data-category="menu">Menu</button>
+            <button data-category="desserts">Desserts</button>
+
+        </div>
+
+        <div class="grid">
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>SINALAU BAKAS</h3>
+                <P> Harga :RM</P>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>BAROBBO</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src=TUHAU.jpeg>
+                <h3>TUHAU</h3>
+                <p>Harga :RM</p>
+                <p>Info: Tuhau is a common traditional side dish of the Kadazandusun ethnic group, which is made of wild
+                    ginger and is scientifically known as Etlingera coccinea. The ginger is finely chopped and then
+                    mixed with ingredients like lime juice or vinegar for acidity, diced chilis, diced garlic, and salt.
+                </p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src=HINAVA.jpeg>
+                <h3>HINAVA</h3>
+                <p>Harga :RM12.00</p>
+                <p>Info:BLA BLA BLA</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>PINASAKAN</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>Piaren Ah Manuk</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>AMBUYAT</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>LATOK</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>BAK KUT THE</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>ULAT MULONG</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>SIPUT BABI</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>LINOPOT</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>BUTOD</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>KON LAU MIE</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="menu">
+                <img src="" alt="">
+                <h3>SASAU SANYUK</h3>
+                <p>Harga :RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>PUDING KELAPA</h3>
+                <p>Harga :RM</p>
+                <p>info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>KUIH CINCIN</h3>
+                <p>Harga : RM</p>
+                <p>Info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>PENJARAM</h3>
+                <p>Harga :</p>
+                <p>info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>KUIH TELINGA BABI</h3>
+                <p>Harga :</p>
+                <p>info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>LINOBOK</h3>
+                <p>Harga :</p>
+                <p>info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>AMPLANG</h3>
+                <p>Harga :RM</p>
+                <p>info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>CAMPIANG</h3>
+                <p>Harga :RM</p>
+                <p>info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>SERI MUKA</h3>
+                <p>Harga :RM</p>
+                <p>info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>KUIH LENGGANG</h3>
+                <p>Harga :RM</p>
+                <p>info</p>
+            </div>
+            <div class="card" data-category="desserts">
+                <img src="" alt="">
+                <h3>KUIH JALA</h3>
+                <p>Harga :RM</p>
+                <p>info</p>
+            </div>
+        </div>
+    </div>
+
+    <footer></footer> HAK CIPTA CAFE SMJ SMM ABC
+
+    <!-- Skrip -->
+    <script>
+        // Slider
+        let slides = document.querySelectorAll('.hero img');
+        let current = 0;
+        setInterval(() => {
+            slides[current].classList.remove('active');
+            current = (current + 1) % slides.length;
+            slides[current].classList.add('active');
+        }, 3500);
+
+        // Filter
+        const buttons = document.querySelectorAll('.filter-buttons button');
+        const cards = document.querySelectorAll('.card');
+
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                buttons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const category = btn.dataset.category;
+                cards.forEach(card => {
+                    if (category === 'all' || card.dataset.category === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+<!DOCTYPE html>
+<html>
+
+<!DOCTYPE html>
+<html>
+
+<!DOCTYPE html>
+<html>
